@@ -69,7 +69,7 @@ The scanner software operates with the coordinates in several coordinate systems
 The scanner also supports multiple logical coordinate systems and allows "slice" rotation matrix to be loaded into the hardware. When gradient pulses are played out all the amplitudes are automatically converted into physical coordinates. For the externally prescribed saturation pulses, the matrix can be expressed as: 
     
     cos α cos β 	- sin α		cos α sin β
-    sin α cos β	cos α		sin α sin β
+    sin α cos β		cos α		sin α sin β
     -sin β		0		cos β
     
 
