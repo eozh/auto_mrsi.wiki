@@ -33,7 +33,7 @@ The documentation below contains excerpts from the dissertation titled "Automate
 
 ## Sample Data
 
-A set of dicom images that can be used to generate MRSI prescription can be downloaded from the [sample_data](https://sourceforge.net/projects/sivic/files/sample_data/) directory in the "Files" section. 
+A set of dicom images that can be used to generate MRSI prescription can be downloaded from the [sample_input](https://github.com/eozh/auto_mrsi/tree/master/sample_input) directory in the repository. 
 
 ## Contact
 
