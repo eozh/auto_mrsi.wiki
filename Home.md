@@ -8,12 +8,12 @@ The automated prescription algorithm and its application is described in (2). An
 
 ## Source Code
 
-The source code can be checked out from the Subversion repository: 
+The source code can be checked out from the git repository: 
     
-    svn co https://sivic.svn.sourceforge.net/svnroot/sivic/auto_mrsi_prescription
+    git clone https://github.com/eozh/auto_mrsi.git
     
 
-You can browse it on the web at [source:auto_mrsi_prescription/trunk](/apps/trac/sivic/browser/auto_mrsi_prescription/trunk)
+You can browse it on the web at https://github.com/eozh/auto_mrsi
 
 ## Requirements
 
