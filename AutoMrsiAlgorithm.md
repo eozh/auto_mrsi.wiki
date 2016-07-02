@@ -8,7 +8,7 @@ The automated prescription technique used in this study included acquisition of 
 
 A series of axial T1-weighted 3D IR-SPGR anatomic images without lipid suppression was acquired as part of the clinical imaging protocol (256x256x120 matrix, 240x240x180 mm FOV, 15˚ flip angle, TE = 2.5 ms, TR=7.8 ms) using a 3T MR scanner (GE Healthcare, Waukesha, WI). Image processing and automated prescription were performed by a custom software package that was implemented in Matlab (MathWorks, Natick, MA), compiled into executable code and installed on the scanner console. The images were segmented into 3D lipid and brain tissue masks using the k-means clustering algorithm with k=3. 
 
-![](wiki/images/technique_overview.jpg)
+![](images/technique_overview.jpg)
 
 _Technique overview. (a) anatomical MRI image, (b) segmented lipid and brain tissue masks, (c) sets of points, defining the brain and lipid surfaces (d) calculated OVS saturation band and PRESS box configuration, (e) saturation band and PRESS box parameters loaded into the MRSI pulse sequence._
 
@@ -20,7 +20,7 @@ An oblique plane was defined using anterior-inferior and posterior-inferior land
 
 To find the optimum PRESS box placement, the algorithm iteratively searched for parameters that minimized the following cost function: 
 
-![](wiki/images/press_box_cost_function.png)
+![](images/press_box_cost_function.png)
 
 Si – faces of the PRESS box  
 o – origin (center of mass of the brain surface)  
@@ -36,7 +36,7 @@ The algorithm that optimized the saturation bands searched for a configuration w
 
 The OVS saturation band configuration was optimized in 3 stages by minimizing the following cost function with different constraints: 
 
-![](wiki/images/sat_band_cost_function.png)
+![](images/sat_band_cost_function.png)
 
 where:   
 Si – planes of sat bands  
