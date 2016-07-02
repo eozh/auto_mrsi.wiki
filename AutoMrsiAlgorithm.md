@@ -45,7 +45,7 @@ o – origin (center of mass of the brain surface)
 Vout,i – outer volume of band Si  
 wdist, wpen – weights for distance and penalty terms 
 
-Intuitively term 1 of the cost function would be minimal when the planes lie closest to the lipid surface. The distance term (term 2) added regularization when the planes were far from the surface. The penalty term (term 3) insured that the planes remained on the outer side of the lipid surface during optimization. ![](wiki/images/sat_band_optimization.png)
+Intuitively term 1 of the cost function would be minimal when the planes lie closest to the lipid surface. The distance term (term 2) added regularization when the planes were far from the surface. The penalty term (term 3) insured that the planes remained on the outer side of the lipid surface during optimization. ![](images/sat_band_optimization.png)
 
 _The stages of prescription optimization. (a) the lower oblique plane was defined using anatomical landmarks, (b) optimization of dimension of the PRESS box, (c) optimization of distances to individual saturation bands, (d) fine optimization of saturation bands in the sagittal plane, (e) fine optimization of saturation bands in the axial plane, (f) defining the inner and outer surfaces of the saturation bands._
 
