@@ -1,6 +1,6 @@
 # Automated Prescription for Brain 3D MRSI
 
-![](images/automatic_prescription_3d.jpg)
+![](wiki/images/automatic_prescription_3d.jpg)
 
 MRSI placement software has been developed to perform automated prescription of brain 3D MR spectroscopic imaging. It uses a directory of T1-weighted DICOM images as an input to the automated prescription algorithm and produces two files: sat_bands.dat and press_box.dat. 
 
