@@ -108,9 +108,9 @@ _Example of the PRESS box prescription file_
 
 The angles of rotation are used to calculate the slice orientation matrix that is loaded into the hardware during the excitation: 
     
-    cos γ cos β	cos γ    sin β sin α - sin γ cos α     cos γ sin β cos α + sin γ sin α
-    sin γ cos β	sin γ    sin β sin α  + cos γ cos α    sin γ sin β cos α - cos γ sin α
-    -sin β               cos β sin α                   cos β cos α
+    cos γ cos β    cos γ sin β sin α - sin γ cos α     cos γ sin β cos α + sin γ sin α
+    sin γ cos β    sin γ sin β sin α  + cos γ cos α    sin γ sin β cos α - cos γ sin α
+    -sin β         cos β sin α                         cos β cos α
     
 
 The S coordinate of the PRESS box center determines the position of the patient table, so that the PRESS box ends up in the same axial plane as the magnet isocenter. The coordinates or the PRESS box center are then converted to the logical coordinate system using the table position and the rotation matrix, calculated earlier. They are used to determine the center of the field of view by modifying the offsets for the phase encoding gradients. 
