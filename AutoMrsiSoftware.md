@@ -68,9 +68,9 @@ The scanner software operates with the coordinates in several coordinate systems
 
 The scanner also supports multiple logical coordinate systems and allows "slice" rotation matrix to be loaded into the hardware. When gradient pulses are played out all the amplitudes are automatically converted into physical coordinates. For the externally prescribed saturation pulses, the matrix can be expressed as: 
     
-    cos α cos β 	- sin α		cos α sin β
-    sin α cos β		cos α		sin α sin β
-    -sin β		0		cos β
+    cos α cos β       - sin α           cos α sin β
+    sin α cos β         cos α           sin α sin β
+    -sin β              0               cos β
     
 
 All the saturation bands become orthogonal to the Z axis in their respective logical coordinate systems. The logical Z gradient strength required to achieve the specified band thickness and the frequency offset to place the band at the specified distance from origin are then calculated. 
@@ -108,9 +108,9 @@ _Example of the PRESS box prescription file_
 
 The angles of rotation are used to calculate the slice orientation matrix that is loaded into the hardware during the excitation: 
     
-    cos γ cos β	cos γ sin β sin α - sin γ cos α		cos γ sin β cos α + sin γ sin α
-    sin γ cos β	sin γ sin β sin α  + cos γ cos α	sin γ sin β cos α - cos γ sin α
-    -sin β		cos β sin α				cos β cos α
+    cos γ cos β	cos γ    sin β sin α - sin γ cos α     cos γ sin β cos α + sin γ sin α
+    sin γ cos β	sin γ    sin β sin α  + cos γ cos α    sin γ sin β cos α - cos γ sin α
+    -sin β               cos β sin α                   cos β cos α
     
 
 The S coordinate of the PRESS box center determines the position of the patient table, so that the PRESS box ends up in the same axial plane as the magnet isocenter. The coordinates or the PRESS box center are then converted to the logical coordinate system using the table position and the rotation matrix, calculated earlier. They are used to determine the center of the field of view by modifying the offsets for the phase encoding gradients. 
